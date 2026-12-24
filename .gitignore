@@ -1,0 +1,39 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Dataset and database
+data/raw/
+database/*.db
+
+# Generated outputs
+outputs/models/*.pkl
+outputs/models/*.joblib
+outputs/powerbi/
+outputs/sql/
+outputs/shap/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Operating system
+.DS_Store
+Thumbs.db
